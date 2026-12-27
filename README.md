@@ -8,18 +8,19 @@ Two closely related Malayic standards, coordinated through a shared regional ter
 
 | File | Description |
 |------|-------------|
-| `Index.html` | Self-contained interactive dashboard (no internet or libraries required). |
+| `index.html` | Self-contained interactive dashboard (no internet or libraries required). |
 | `05 Coded Dataset.xlsx` | The full 185-term coded dataset (terms, techniques, term type, register, borrowing codes). |
 | `validate.RData` | R workspace for reproducing the statistical tests. |
 
 ## Viewing the dashboard
 
-Just **double-click `Index.html`** to open it in any web browser — it works fully offline. Features:
+Just **double-click `index.html`** to open it in any web browser. It works fully offline.
 
-- **Primary ↔ Sensitivity coding toggle** — flips the native Indonesian initialisms (APD, PDP, ODP) between *borrowing* and *nativisation*; every figure, chart, and table recomputes live.
-- **KPI cards** — overall borrowing rates, paired odds ratio, concordance counts.
-- **Charts** — borrowing rate by term type and by register, the full translation-technique distribution, and a forest plot of the combined-model odds ratios with confidence intervals.
-- **Searchable, sortable, filterable table** of all 185 terms (by English/Indonesian/Malay text, term type, register, or outcome).
+- **Scrolling story**: each of the 185 terms is a tile split into an Indonesian half and a Malay half. The tiles regroup as you read, from the overall rates to term type, acronyms and vocabulary. Point at a tile to see its words.
+- **Coding switch**: counts the native Indonesian initialisms (APD, PDP, ODP) as *borrowed* (primary coding) or *not borrowed* (sensitivity coding). The story and the table of terms update.
+- **Combined model and official sources**: adjusted odds ratios with their intervals, and how many forms are recorded in KBBI, PRPM and Istilah MABBIM.
+- **Translation techniques**: a paired chart in which selecting a technique shows how the other language handled the same terms, followed by a searchable table of the technique used for every Indonesian and Malay equivalent.
+- **The 185 coded terms**: a searchable, sortable and filterable table. Each term opens to show its techniques and sources.
 
 ## The dataset
 
@@ -32,7 +33,7 @@ Just **double-click `Index.html`** to open it in any web browser — it works fu
 
 ## Key findings
 
-- Indonesian borrows substantially more often than Malay: **62.7% vs 44.3%** (exact McNemar, *p* < .001; paired OR = **4.78**).
+- Indonesian borrows substantially more often than Malay: **67.6% vs 48.1%** (exact McNemar, *p* < .001; paired OR = **8.20**).
 - The asymmetry is **conditioned by term type** — large for ordinary vocabulary but **reversed for acronyms**, where Malay keeps the English initialism (PPE/PUI/PUM) and Indonesian coins native ones (APD/PDP/ODP).
 - **Register sets the volume, not the gap**: both languages borrow internationalisms readily, while Malay's resistance concentrates in common-core vocabulary — yet the Indonesian–Malay gap holds across both registers.
 - The pattern is best read as a difference in **language-planning orientation**, not in linguistic structure.
@@ -47,4 +48,4 @@ Ardik Ardianto · Agus Riyanto
 
 ---
 
-*This dashboard accompanies the manuscript "Loan or Translate? The Borrowing Asymmetry in English COVID-19 Health Terminology."*
+*This dashboard accompanies the manuscript "Loan or Translate? The Borrowing Asymmetry in English COVID-19 Health Terminology in Indonesian and Malay Equivalents."*
